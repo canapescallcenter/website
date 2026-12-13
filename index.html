@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canapes Call Center</title>
+<meta name="claude:search" content="A one-page company website for Canapes Call Center, a customer-engagement and digital-marketing services company. It presents the company's services, mission, goals, objectives and a contact section with email, phone and a Hallandale Beach, Florida address. Sky-blue hero with an illustrated call-center and analytics dashboard, white content sections and a dark footer. A business landing page or corporate homepage.">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--alt:light-dark(#eef7fd,#10223a);--ink:light-dark(#10223a,#e8f1f8);--mute:light-dark(#4a5d75,#a9bccd);--sky:#4fb3e8;--deep:#10223a;--acc:#ff7a1a;--line:light-dark(#d6e6f2,#1f3754);--card:light-dark(#ffffff,#132a45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,54px);font-weight:700}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:600}
+h3{font-size:20px;font-weight:600;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font:700 20px Outfit,Inter,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .mark{width:38px;height:38px;flex:none}.logo span{display:grid;line-height:1}.logo small{font:500 13px Inter,sans-serif;color:#a9d8f3;margin-top:3px}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:#d7e7f5}
+.links a:hover,.links a:focus-visible{background:#1d3a5c;color:#fff}
+@media(max-width:720px){.links{display:none}}
+.hero{background:var(--sky);color:var(--deep)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero p{font-size:18px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;margin:6px 10px 0 0}
+.btn.main{background:var(--deep);color:#fff}
+.btn.ghost{border:2px solid var(--deep);color:var(--deep)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.alt{background:var(--alt)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:19px;color:var(--ink)}
+.mute{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card svg{width:40px;height:40px;margin-bottom:12px}
+.card p{margin:0;color:var(--mute)}
+.mission{background:var(--deep);color:#fff}
+.mission blockquote{margin:0;font:600 clamp(24px,3vw,36px)/1.25 Outfit,Inter,sans-serif;max-width:30ch}
+.mission blockquote b{color:var(--acc);font-weight:600}
+.pillars{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pillars span{border:1px solid #2f4e72;border-radius:999px;padding:8px 16px;color:#d7e7f5}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:28px}
+.goal{border-top:4px solid var(--sky);padding-top:16px}
+.goal:first-child{border-color:var(--acc)}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.steps li b{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--sky);color:var(--deep);font:700 18px Outfit,sans-serif}
+.steps h3{margin:2px 0 4px}
+.steps p{margin:0;color:var(--mute)}
+.contact{background:var(--sky);color:var(--deep)}
+.cbox{background:#fff;color:var(--deep);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;border-bottom:1px solid #d6e6f2;padding-bottom:12px}
+.cbox a{color:var(--deep);font-weight:500}.row:last-child{border:0;padding:0}
+.row span:first-child{font-weight:600}
+.todo{background:#fff1e5;color:#9a4100;border:1px dashed var(--acc);border-radius:6px;padding:1px 8px;font-size:14px}
+footer{background:var(--deep);color:#a9bccd;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top" aria-label="Canapes Call Center home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C12.4 4 4 12 4 22.5c0 5.6 2.4 10.4 6.4 13.8L8 44l9.6-4.6c2 .5 4.2.8 6.4.8 11.6 0 20-8 20-18.7S35.6 4 24 4z" fill="#4fb3e8"/><rect x="14" y="24" width="5" height="8" rx="2.5" fill="#10223a"/><rect x="21.5" y="18" width="5" height="14" rx="2.5" fill="#10223a"/><rect x="29" y="12" width="5" height="20" rx="2.5" fill="#ff7a1a"/></svg><span>Canapes<small>Call Center</small></span></a>
+  <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#mission">Mission</a><a href="#goals">Goals</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Customer engagement and digital marketing, working as one.</h1>
+    <p>Canapes Call Center combines call-center operations with online marketing, CRM management and AI-powered tools to help businesses attract, convert and keep customers.</p>
+    <a class="btn main" href="#services">Our services</a><a class="btn ghost" href="#contact">Contact us</a>
+  </div>
+  <svg viewBox="0 0 560 420" role="img" aria-label="Illustration of a call-center agent with a headset beside a marketing analytics dashboard">
+    <defs>
+      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3f1fb"/></linearGradient>
+      <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4c6a0"/><stop offset="1" stop-color="#d99c73"/></linearGradient>
+    </defs>
+    <ellipse cx="290" cy="392" rx="250" ry="18" fill="#2a8fc6" opacity=".45"/>
+    <rect x="150" y="34" width="380" height="270" rx="18" fill="#10223a"/>
+    <rect x="164" y="48" width="352" height="242" rx="10" fill="url(#scr)"/>
+    <rect x="164" y="48" width="352" height="34" rx="10" fill="#d6e9f7"/>
+    <circle cx="184" cy="65" r="5" fill="#ff7a1a"/><circle cx="200" cy="65" r="5" fill="#4fb3e8"/><circle cx="216" cy="65" r="5" fill="#10223a" opacity=".3"/>
+    <text x="184" y="110" font-family="Outfit,sans-serif" font-size="14" font-weight="600" fill="#10223a">Campaign performance</text>
+    <g fill="#4fb3e8">
+      <rect x="186" y="222" width="26" height="48" rx="4"/><rect x="222" y="200" width="26" height="70" rx="4"/><rect x="258" y="210" width="26" height="60" rx="4"/><rect x="294" y="176" width="26" height="94" rx="4"/><rect x="330" y="150" width="26" height="120" rx="4" fill="#ff7a1a"/>
+    </g>
+    <polyline points="186,190 235,170 270,178 306,146 344,124" fill="none" stroke="#10223a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="344" cy="124" r="6" fill="#10223a"/>
+    <rect x="378" y="96" width="122" height="76" rx="10" fill="#10223a"/>
+    <text x="392" y="122" font-family="Inter,sans-serif" font-size="11" fill="#a9d8f3">CRM pipeline</text>
+    <rect x="392" y="134" width="94" height="8" rx="4" fill="#2f4e72"/><rect x="392" y="134" width="66" height="8" rx="4" fill="#4fb3e8"/>
+    <rect x="392" y="150" width="94" height="8" rx="4" fill="#2f4e72"/><rect x="392" y="150" width="44" height="8" rx="4" fill="#ff7a1a"/>
+    <rect x="378" y="184" width="122" height="86" rx="10" fill="#ffffff" stroke="#d6e6f2"/>
+    <circle cx="414" cy="227" r="24" fill="none" stroke="#d6e9f7" stroke-width="10"/>
+    <path d="M414 203a24 24 0 1 1-22.8 31.4" fill="none" stroke="#4fb3e8" stroke-width="10" stroke-linecap="round"/>
+    <rect x="448" y="212" width="40" height="7" rx="3.5" fill="#10223a" opacity=".7"/><rect x="448" y="226" width="30" height="7" rx="3.5" fill="#10223a" opacity=".3"/><rect x="448" y="240" width="36" height="7" rx="3.5" fill="#10223a" opacity=".3"/>
+    <path d="M314 304h52l10 70h-72z" fill="#0b1726"/>
+    <rect x="270" y="370" width="140" height="12" rx="6" fill="#0b1726"/>
+    <path d="M30 392c0-78 40-124 108-124s108 46 108 124z" fill="#10223a"/>
+    <path d="M138 268c40 0 72 24 90 64l-90 60z" fill="#0b1726" opacity=".5"/>
+    <rect x="122" y="236" width="32" height="40" rx="10" fill="url(#skin)"/>
+    <circle cx="138" cy="196" r="52" fill="url(#skin)"/>
+    <path d="M86 196c-4-50 30-74 58-72 34 2 50 28 46 58-12-20-34-30-60-26-18 2-34 16-44 40z" fill="#3a2418"/>
+    <path d="M80 196a58 58 0 0 1 116 0" fill="none" stroke="#10223a" stroke-width="8" stroke-linecap="round"/>
+    <rect x="72" y="186" width="20" height="34" rx="9" fill="#ff7a1a"/>
+    <path d="M84 220c4 22 24 34 46 32" fill="none" stroke="#10223a" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="134" cy="252" r="7" fill="#10223a"/>
+    <rect x="420" y="312" width="110" height="52" rx="14" fill="#ffffff"/>
+    <path d="M444 364l-6 16 22-16z" fill="#ffffff"/>
+    <circle cx="452" cy="338" r="6" fill="#4fb3e8"/><circle cx="475" cy="338" r="6" fill="#4fb3e8"/><circle cx="498" cy="338" r="6" fill="#ff7a1a"/>
+  </svg>
+</div></header>
+
+<section class="band" id="about"><div class="wrap two">
+  <div><h2>About the company</h2></div>
+  <div>
+    <p class="lead">Canapes Call Center Inc. is a customer-engagement and digital-marketing services company.</p>
+    <p class="mute">We bring together professional call-center operations and modern online marketing. By pairing human customer service with CRM management, marketing automation and AI-powered tools, we help businesses attract new customers, convert interest into sales and keep the customers they win.</p>
+    <p class="mute">We specialize in working with catering companies in the food-service industry, helping them reach new clients, manage inquiries and orders, and build lasting customer relationships.</p>
+  </div>
+</div></section>
+
+<section class="band alt" id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="mute">Services that cover the full customer journey, from the first campaign to the follow-up call.</p>
+  <div class="grid" id="svc"></div>
+</div></section>
+
+<section class="band mission" id="mission"><div class="wrap two">
+  <div><h2>Our mission</h2><p style="color:#a9bccd">Why we exist and how we measure ourselves.</p></div>
+  <div>
+    <blockquote>To help businesses grow by combining professional customer service with modern marketing technology, delivering <b>measurable results</b> from every campaign and customer interaction.</blockquote>
+    <div class="pillars"><span>Customer service</span><span>CRM systems</span><span>AI tools</span><span>Data analytics</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="goals"><div class="wrap">
+  <h2>Where we are headed</h2>
+  <div class="goals" id="gl"></div>
+</div></section>
+
+<section class="band alt" id="approach"><div class="wrap">
+  <h2>A data-driven approach</h2>
+  <p class="mute">Our objectives describe how we work with every client: research first, measurable campaigns, and clear reporting.</p>
+  <ol class="steps" id="st"></ol>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap two">
+  <div>
+    <h2>Let's talk about your customers</h2>
+    <p>Whether you need a new campaign, a CRM set-up or call-center support, we would be glad to hear from you.</p>
+  </div>
+  <div class="cbox">
+    <div class="row"><span>Email</span><a href="mailto:info@canapescallcenter.com">info@canapescallcenter.com</a></div>
+    <div class="row"><span>Phone</span><a href="tel:+17863934614">(786) 393-4614</a></div>
+    <div class="row"><span>Address</span><span>913 SW 8th Ave<br>Hallandale Beach, FL 33009</span></div>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span>© <span id="yr"></span> Canapes Call Center Inc. All rights reserved.</span>
+  <span>Customer engagement · Digital marketing · CRM · AI</span>
+</div></footer>
+
+<script>
+{
+const ic={
+ mail:'<path d="M6 10h28v20H6z" fill="none" stroke="#4fb3e8" stroke-width="3" stroke-linejoin="round"/><path d="M6 10l14 11 14-11" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linejoin="round"/>',
+ crm:'<circle cx="20" cy="14" r="6" fill="none" stroke="#4fb3e8" stroke-width="3"/><path d="M8 34c0-7 5-12 12-12s12 5 12 12" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round"/>',
+ auto:'<path d="M8 20a12 12 0 0 1 21-8M32 20a12 12 0 0 1-21 8" fill="none" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round"/><path d="M29 5v7h-7M11 35v-7h7" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+ ai:'<rect x="9" y="9" width="22" height="22" rx="5" fill="none" stroke="#4fb3e8" stroke-width="3"/><path d="M15 25l3-10h4l3 10M16 22h8" fill="none" stroke="#ff7a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',
+ res:'<path d="M8 32V20M16 32V12M24 32V24M32 32V8" stroke="#4fb3e8" stroke-width="4" stroke-linecap="round"/><path d="M6 35h28" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round"/>',
+ call:'<path d="M8 22v-2a12 12 0 0 1 24 0v2" fill="none" stroke="#4fb3e8" stroke-width="3"/><rect x="5" y="21" width="7" height="11" rx="3" fill="#ff7a1a"/><rect x="28" y="21" width="7" height="11" rx="3" fill="#ff7a1a"/>'
+};
+const svc=[
+ ['mail','Online marketing campaigns','Email, social media, SEO and paid advertising campaigns built around clear goals.'],
+ ['crm','CRM setup and management','Setting up and managing CRM systems so every lead and customer is tracked and followed up.'],
+ ['auto','Marketing automation','Automated journeys that nurture leads and keep customers engaged.'],
+ ['ai','AI-driven content and analytics','AI tools for content creation, campaign optimization and deeper analytics.'],
+ ['res','Market research and reporting','Research on consumer trends, competitors and pricing, turned into clear reports.'],
+ ['call','Call-center and sales support','Professional phone support and sales assistance for your customers.']
+];
+document.getElementById('svc').innerHTML=svc.map(s=>`<div class="card"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const gl=[
+ ['Lead in data-driven services','Become a leading provider of data-driven digital-marketing and customer-engagement services for small and mid-sized businesses.'],
+ ['Grow across industries and regions','Expand our client base across additional industries and regions.'],
+ ['Lead in CRM and AI','Lead in the use of CRM and AI technologies in marketing and customer service.']
+];
+document.getElementById('gl').innerHTML=gl.map(g=>`<div class="goal"><h3>${g[0]}</h3><p class="mute">${g[1]}</p></div>`).join('');
+const st=[
+ ['Research the market','Ongoing research on consumer trends, competitors and pricing to identify target audiences and opportunities for clients.'],
+ ['Plan and launch campaigns','Plan, launch and optimize multi-channel online campaigns with clear, measurable goals.'],
+ ['Strengthen CRM and automation','Expand CRM and marketing-automation capabilities to improve lead management, customer segmentation and retention.'],
+ ['Integrate AI','Use AI tools in campaign optimization, content creation, analytics and customer communication.'],
+ ['Measure and report','Measure campaign performance and turn the data into clear reports and strategic recommendations.']
+];
+document.getElementById('st').innerHTML=st.map((s,i)=>`<li><b>${i+1}</b><div><h3>${s[0]}</h3><p>${s[1]}</p></div></li>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
